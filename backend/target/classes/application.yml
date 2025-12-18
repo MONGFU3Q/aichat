@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+knife4j:
+  enable: true
+  openapi:
+    title: 脑筋急转弯API文档
+    description: AI聊天接口文档
+    version: v1.0
+    group:
+      default:
+        group-name: 默认分组
+        api-rule: package
+        api-rule-resources:
+          - com.zychen.aichat.controller
+
+ai:
+  apiKey: 51a2752f-a758-410b-abc6-c76e40e422da

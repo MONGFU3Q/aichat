@@ -1,0 +1,7 @@
+com\zychen\aichat\model\ChatRoom.class
+com\zychen\aichat\AichatApplication.class
+com\zychen\aichat\service\impl\ChatServiceImpl.class
+com\zychen\aichat\controller\ChatController.class
+com\zychen\aichat\service\ChatService.class
+com\zychen\aichat\config\AiConfig.class
+com\zychen\aichat\service\AiManage.class
